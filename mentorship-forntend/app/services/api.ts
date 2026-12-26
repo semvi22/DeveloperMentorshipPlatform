@@ -27,13 +27,20 @@ export async function apiRequest<T = any>(
 ): Promise<T> {
   const response = await sendRequest(endpoint, options);
 
-  const data = await response.json().catch(() => null);
+  const text = await response.text();
+let data: any = text;
+try {
+  data = JSON.parse(text);
+} catch {
+  // plain text response, such as the login token
+}
 
-  if (!response.ok) {
-    throw new Error(
-      data?.message || data?.error || `Request failed: ${response.status}`
-    );
-  }
+if (!response.ok) {
+  throw new Error(
+    data?.message || data?.error || (typeof data === "string" && data) ||
+      `Request Failed: ${response.status}`
+  );
+}
 
   return data as T;
 }

@@ -29,11 +29,17 @@ export default function LoginPage() {
 
     try {
       // STEP 1: Login request
-      const token = await apiRequest("/api/auth/login", {
-        method: "POST",
-        body: JSON.stringify({ email, password }),
-      });
+      const data = await apiRequest<
+  string | { token?: string; accessToken?: string; jwt?: string }
+>("/api/auth/login", {
+  method: "POST",
+  body: JSON.stringify({ email, password }),
+});
 
+const token =
+  typeof data === "string"
+    ? data
+    : data?.token ?? data?.accessToken ?? data?.jwt;
       if (typeof token !== "string" || !token.includes(".")) {
         throw new Error("Invalid login token received from server.");
       }
