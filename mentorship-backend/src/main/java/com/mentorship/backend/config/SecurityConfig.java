@@ -33,12 +33,13 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(List.of(
-            "http://localhost:3000",
-            "http://127.0.0.1:3000",
-            "https://developer-mentorship-platform-semvi.vercel.app",
-            "https://developer-mentorship-platform.vercel.app",
-            "https://developer-mentorship-platform-git-main-semvi.vercel.app"
-        ));
+        	    "http://localhost:3000",
+        	    "http://127.0.0.1:3000",
+        	    "https://developer-mentorship-platfrom.vercel.app",
+        	    "https://developer-mentorship-platform-semvi.vercel.app",
+        	    "https://developer-mentorship-platform.vercel.app",
+        	    "https://developer-mentorship-platform-git-main-semvi.vercel.app"
+        	));
 
         configuration.setAllowedMethods(List.of(
             "GET",
