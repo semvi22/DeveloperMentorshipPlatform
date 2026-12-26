@@ -30,7 +30,8 @@ public class WebSocketConfig implements WebSocketMessageBrokerConfigurer {
         .setAllowedOriginPatterns(
                 "http://localhost:3000",
                 "http://192.168..:3000",
-                "https://curriculum-father-holder-barry.trycloudflare.com")
+                "https://developer-mentorship-platfrom.vercel.app"
+               )
         .withSockJS();
         
     }
