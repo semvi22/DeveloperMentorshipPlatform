@@ -23,7 +23,7 @@ A full-stack web application connecting students with mentors through online mee
   
 🚀 Deployment
 
-- Frontend (Vercel): https://developer-mentorship-platform.vercel.app
+- Frontend (Vercel): https://developer-mentorship-platfrom.vercel.app
 - Backend (Railway): https://developermentorshipplatfrom-production.up.railway.app
 
 👨‍💻 Author
