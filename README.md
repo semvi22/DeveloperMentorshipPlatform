@@ -20,28 +20,11 @@ A full-stack web application connecting students with mentors through online mee
 - Editor: Monaco Editor
 - Tools: Maven, Postman, Git, GitHub
 - Deployment: Vercel, Railway
+  
+🚀 Deployment
 
-💻 Run Locally
-
-git clone https://github.com/semvi22/DeveloperMentorshipPlatform.git
-cd DeveloperMentorshipPlatform
-
-Configure PostgreSQL and backend settings, then run:
-
-cd mentorship-backend
-mvn spring-boot:run
-
-In another terminal:
-
-cd mentorship-frontend
-npm install
-npm run dev
-
-Open "http://localhost:3000".
-
-🌐 Live Demo
-
-"Open DevMentor" (https://developer-mentorship-platform.vercel.app)
+- Frontend (Vercel): https://developer-mentorship-platform.vercel.app
+- Backend (Railway): https://developermentorshipplatfrom-production.up.railway.app
 
 👨‍💻 Author
 
